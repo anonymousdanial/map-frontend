@@ -41,7 +41,7 @@ const Index = () => {
         {/* Header */}
         <div className="px-4 pt-4 pb-2 flex items-baseline justify-between">
           <h1 className="font-mono text-xs tracking-[0.3em] text-muted-foreground">
-            ESP32 VEHICLE DETECTION SYSTEM
+            Vehicle Detection System
           </h1>
           <span className="font-mono text-[10px] text-primary">● LIVE</span>
         </div>

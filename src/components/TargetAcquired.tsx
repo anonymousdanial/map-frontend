@@ -8,7 +8,7 @@ export default function TargetAcquired({ detection }: TargetAcquiredProps) {
   return (
     <div className="border border-primary bg-surface p-4">
       <div className="text-[10px] tracking-[0.3em] text-primary font-sans mb-3">
-        TARGET ACQUIRED
+        Object Detected
       </div>
       <div className="grid grid-cols-2 md:grid-cols-4 gap-4 font-mono text-sm">
         <div>
